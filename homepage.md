@@ -33,7 +33,7 @@
       margin-top: 14vh;
       padding: 14px 28px;
       font-size: clamp(1.1rem, 3vw, 1.5rem);
-      font-weight: 500;
+      font-weight: 500; 
       color: #000000;
       background-color: #ffffff;
       border: 1.5px solid #000000;
